@@ -30,6 +30,6 @@ A proposta é desenvolver um sistema que simplifique e otimize essa experiência
 
 # Especificação dos cenário do caso de uso
 
-[Template_de_Caso_de_USo.pdf](https://github.com/NicholasLeal7/Projeto-de-Software-04N/files/14913555/Template_de_Caso_de_USo.pdf)
+[Especificao_ComprarPassagemAerea.pdf](https://github.com/NicholasLeal7/Projeto-de-Software-04N/files/14913585/Especificao_ComprarPassagemAerea.pdf)
 
 # Figma
