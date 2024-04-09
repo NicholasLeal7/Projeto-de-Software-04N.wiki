@@ -30,6 +30,12 @@ A proposta é desenvolver um sistema que simplifique e otimize essa experiência
 
 # Especificação dos cenário do caso de uso
 
+Para realizarmos a especificação dos cenários do caso de uso, selecionamos os três principais casos de uso para dividirmos entre o nosso grupo.
+
+Utilizamos o template disponibilizado no Moodle para realizar a atividade.
+
+Segue abaixo os PDFs das especificações dos cenários de cada caso de uso:
+
 [Especificao_ComprarPassagemAerea.pdf](https://github.com/NicholasLeal7/Projeto-de-Software-04N/files/14913689/Especificao_ComprarPassagemAerea.pdf)
 
 [Especificao_CancelarPassagemAerea.pdf](https://github.com/NicholasLeal7/Projeto-de-Software-04N/files/14913690/Especificao_CancelarPassagemAerea.pdf)
