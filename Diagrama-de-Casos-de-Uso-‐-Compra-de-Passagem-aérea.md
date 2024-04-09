@@ -26,8 +26,5 @@ O projeto que decidimos abordar é “Compras de Passagens Aéreas”. Este tema
 A proposta é desenvolver um sistema que simplifique e otimize essa experiência para os clientes. O sistema irá gerenciar várias etapas do processo de compra, desde a aquisição inicial da passagem até o check-in dos bilhetes. Além disso, o sistema também permitirá que os clientes cancelem ou remarquem seus voos, proporcionando maior flexibilidade e conveniência.
 
 # Diagrama de Casos de Uso
+![image](https://github.com/NicholasLeal7/Projeto-de-Software-04N/assets/127363163/2c157750-fd5b-44e8-a937-997306bb6533)
 
-![image](https://github.com/NicholasLeal7/Projeto-de-Software-04N/assets/127363163/3d69c676-a10c-471a-ac8f-032bb409523c)
-![image](https://github.com/NicholasLeal7/Projeto-de-Software-04N/assets/127363163/3cdbb0e9-8c46-42b9-8869-1c7800f08961)
-![image](https://github.com/NicholasLeal7/Projeto-de-Software-04N/assets/127363163/61fc2dc9-1643-46b2-bb3d-07959f94a5eb)
-![image](https://github.com/NicholasLeal7/Projeto-de-Software-04N/assets/127363163/ed40edeb-c104-4899-9b9f-7c03234b85d8)
