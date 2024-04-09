@@ -34,7 +34,6 @@ A proposta é desenvolver um sistema que simplifique e otimize essa experiência
 
 [Especificao_CancelarPassagemAerea.pdf](https://github.com/NicholasLeal7/Projeto-de-Software-04N/files/14913690/Especificao_CancelarPassagemAerea.pdf)
 
-
-
+[Especificao_CancelarPassagemAerea.pdf](https://github.com/NicholasLeal7/Projeto-de-Software-04N/files/14913761/Especificao_CancelarPassagemAerea.pdf)
 
 # Figma
