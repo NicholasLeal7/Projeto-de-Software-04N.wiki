@@ -28,4 +28,6 @@ A proposta é desenvolver um sistema que simplifique e otimize essa experiência
 # Diagrama de Casos de Uso
 ![image](https://github.com/NicholasLeal7/Projeto-de-Software-04N/assets/127363163/1665c188-ad6a-4e9f-a0c2-f503d3d05b90)
 
+# Especificação dos cenário do caso de uso
 
+[Template_de_Caso_de_USo.pdf](https://github.com/NicholasLeal7/Projeto-de-Software-04N/files/14913555/Template_de_Caso_de_USo.pdf)
