@@ -43,3 +43,24 @@ Segue abaixo os PDFs das especificações dos cenários de cada caso de uso:
 [Especificao_CheckinPassageiro.pdf](https://github.com/NicholasLeal7/Projeto-de-Software-04N/files/14926831/Especificao_CheckinPassageiro.pdf)
 
 # Figma
+
+Comprar Passagem:
+
+imagem
+
+Link Figma
+
+Cancelar Passagem:
+
+![image](https://github.com/NicholasLeal7/Projeto-de-Software-04N/assets/127363163/9e4ef69f-1cff-46d9-89ab-99a904180eb3)
+
+
+https://www.figma.com/file/DnXbOUnRizaBZmseHFpR0L/Cancelar-Telas?type=design&node-id=0%3A1&mode=design&t=i73sZU98WGuAW6Ya-1
+
+Check-in Passageiro:
+
+![image](https://github.com/NicholasLeal7/Projeto-de-Software-04N/assets/127363163/6add6e64-1c5d-4f2e-b71d-0458fd334dfd)
+
+https://www.figma.com/file/iDjCefPe4Msxafpz0i8F2O/Check-in-Das-Passagens-A%C3%A9reas?type=design&node-id=0%3A1&mode=design&t=ppK76DQGh8O6b8LN-1
+
+
