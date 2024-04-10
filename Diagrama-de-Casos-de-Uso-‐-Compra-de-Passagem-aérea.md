@@ -36,7 +36,7 @@ Utilizamos o template disponibilizado no Moodle para realizar a atividade.
 
 Segue abaixo os PDFs das especificações dos cenários de cada caso de uso:
 
-[Especificao_ComprarPassagemAerea.pdf](https://github.com/NicholasLeal7/Projeto-de-Software-04N/files/14913689/Especificao_ComprarPassagemAerea.pdf)
+[Especificao_ComprarPassagemAerea.pdf](https://github.com/NicholasLeal7/Projeto-de-Software-04N/files/14926826/Especificao_ComprarPassagemAerea.pdf)
 
 [Especificao_CancelarPassagemAerea.pdf](https://github.com/NicholasLeal7/Projeto-de-Software-04N/files/14913690/Especificao_CancelarPassagemAerea.pdf)
 
