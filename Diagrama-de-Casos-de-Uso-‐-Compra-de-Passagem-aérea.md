@@ -34,6 +34,14 @@ Para realizarmos a especificação dos cenários do caso de uso, selecionamos os
 
 Utilizamos o template disponibilizado no Moodle para realizar a atividade.
 
+As separações dos casos de uso para cada membro do grupo ficou da seguinte maneira:
+
+Cliente deseja comprar a passagem aérea: Gustavo Ibara - 42210720 - 10389067
+
+Cliente deseja cancelar o voô: Nicholas dos Santos Leal - 42210771 - 10409210
+
+Cliente deseja fazer o check-in de seus bilhetes: Patrick Alves Gonçalves - 42214440 - 10409363
+
 Segue abaixo os PDFs das especificações dos cenários de cada caso de uso:
 
 [Especificao_ComprarPassagemAerea.pdf](https://github.com/NicholasLeal7/Projeto-de-Software-04N/files/14926826/Especificao_ComprarPassagemAerea.pdf)
@@ -42,24 +50,24 @@ Segue abaixo os PDFs das especificações dos cenários de cada caso de uso:
 
 [Especificao_CheckinPassageiro.pdf](https://github.com/NicholasLeal7/Projeto-de-Software-04N/files/14926831/Especificao_CheckinPassageiro.pdf)
 
-# Figma
+# Protótipo Figma
 
-Comprar Passagem:
+Comprar Passagem - Gustavo Ibara - 42210720 - 10389067:
 
 imagem
 
 Link Figma
 
-Cancelar Passagem:
+Cancelar Voô - Nicholas dos Santos Leal - 42210771 - 10409210:
 
 ![image](https://github.com/NicholasLeal7/Projeto-de-Software-04N/assets/127363163/9e4ef69f-1cff-46d9-89ab-99a904180eb3)
 
 
 https://www.figma.com/file/DnXbOUnRizaBZmseHFpR0L/Cancelar-Telas?type=design&node-id=0%3A1&mode=design&t=i73sZU98WGuAW6Ya-1
 
-Check-in Passageiro:
+Check-in da Passagem - Patrick Alves Gonçalves - 42214440 - 10409363:
 
-![image](https://github.com/NicholasLeal7/Projeto-de-Software-04N/assets/127363163/6add6e64-1c5d-4f2e-b71d-0458fd334dfd)
+![image](https://github.com/NicholasLeal7/Projeto-de-Software-04N/assets/127363163/837e83f9-5480-4aef-9fbb-d5bb35889161)
 
 https://www.figma.com/file/iDjCefPe4Msxafpz0i8F2O/Check-in-Das-Passagens-A%C3%A9reas?type=design&node-id=0%3A1&mode=design&t=ppK76DQGh8O6b8LN-1
 
