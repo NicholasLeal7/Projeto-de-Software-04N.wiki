@@ -52,20 +52,20 @@ Segue abaixo os PDFs das especificações dos cenários de cada caso de uso:
 
 # Protótipo Figma
 
-Comprar Passagem - Gustavo Ibara - 42210720 - 10389067:
+Caso de uso: Comprar Passagem - Gustavo Ibara - 42210720 - 10389067:
 
 imagem
 
 Link Figma
 
-Cancelar Voô - Nicholas dos Santos Leal - 42210771 - 10409210:
+Caso de uso: Cancelar Voô - Nicholas dos Santos Leal - 42210771 - 10409210:
 
 ![image](https://github.com/NicholasLeal7/Projeto-de-Software-04N/assets/127363163/9e4ef69f-1cff-46d9-89ab-99a904180eb3)
 
 
 https://www.figma.com/file/DnXbOUnRizaBZmseHFpR0L/Cancelar-Telas?type=design&node-id=0%3A1&mode=design&t=i73sZU98WGuAW6Ya-1
 
-Check-in da Passagem - Patrick Alves Gonçalves - 42214440 - 10409363:
+Caso de uso: Check-in da Passagem - Patrick Alves Gonçalves - 42214440 - 10409363:
 
 ![image](https://github.com/NicholasLeal7/Projeto-de-Software-04N/assets/127363163/837e83f9-5480-4aef-9fbb-d5bb35889161)
 
