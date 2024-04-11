@@ -19,5 +19,5 @@ Para criar o protótipo no Figma, meu grupo e eu decidimos seguir um padrão ini
 
 ![image](https://github.com/NicholasLeal7/Projeto-de-Software-04N/assets/127363163/c73fa4bd-c46f-4fa5-9cc5-a9ebd09cc365)
 
- 
+Link do meu figma:
 https://www.figma.com/file/6QBtBIuyjzZ5HetgaZWpD8/Casos-de-uso---Comprar-passagem-a%C3%A9rea?type=design&node-id=0-1&mode=design&t=0dzPmpX27kjrU0xp-0
