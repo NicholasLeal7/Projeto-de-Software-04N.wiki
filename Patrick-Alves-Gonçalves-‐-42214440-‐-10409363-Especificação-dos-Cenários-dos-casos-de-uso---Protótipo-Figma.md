@@ -1,7 +1,9 @@
 # Nome
 
-Nome: Patrick Alves Gonçalves
+Patrick Alves Gonçalves
+
 TIA: 42214440 
+
 RA: 10409363
 
 # Especificação dos Cenários dos casos de uso
