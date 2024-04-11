@@ -10,7 +10,7 @@ RA: 10409363
 
 Para realizarmos a especificação dos cenários do caso de uso, selecionamos os três principais casos de uso para dividirmos entre o nosso grupo.
 
-O meu caso de uso é o Cliente deseja fazer o check-in de seus bilhetes.
+O meu caso de uso é o: Cliente deseja fazer o check-in de seus bilhetes.
 
 [Especificao_CheckinPassageiro.pdf](https://github.com/NicholasLeal7/Projeto-de-Software-04N/files/14936775/Especificao_CheckinPassageiro.pdf)
 
