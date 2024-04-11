@@ -16,6 +16,6 @@ O meu caso de uso é o: Cliente deseja cancelar o voô
 
 # Protótipo Figma
 
-[Especificao_CancelarPassagemAerea.pdf](https://github.com/NicholasLeal7/Projeto-de-Software-04N/files/14913690/Especificao_CancelarPassagemAerea.pdf)
+![image](https://github.com/NicholasLeal7/Projeto-de-Software-04N/assets/127363163/9e4ef69f-1cff-46d9-89ab-99a904180eb3)
 
 https://www.figma.com/file/iDjCefPe4Msxafpz0i8F2O/Check-in-Das-Passagens-A%C3%A9reas?type=design&node-id=0%3A1&mode=design&t=ppK76DQGh8O6b8LN-1
