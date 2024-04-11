@@ -1,0 +1,21 @@
+# Nome
+
+Nicholas dos Santos Leal
+
+TIA: 42210771
+
+RA: 10409210
+
+# Especificação dos Cenários dos casos de uso
+
+Para realizarmos a especificação dos cenários do caso de uso, selecionamos os três principais casos de uso para dividirmos entre o nosso grupo.
+
+O meu caso de uso é o: Cliente deseja cancelar o voô
+
+[Especificao_CancelarPassagemAerea.pdf](https://github.com/NicholasLeal7/Projeto-de-Software-04N/files/14913690/Especificao_CancelarPassagemAerea.pdf)
+
+# Protótipo Figma
+
+[Especificao_CancelarPassagemAerea.pdf](https://github.com/NicholasLeal7/Projeto-de-Software-04N/files/14913690/Especificao_CancelarPassagemAerea.pdf)
+
+https://www.figma.com/file/iDjCefPe4Msxafpz0i8F2O/Check-in-Das-Passagens-A%C3%A9reas?type=design&node-id=0%3A1&mode=design&t=ppK76DQGh8O6b8LN-1
