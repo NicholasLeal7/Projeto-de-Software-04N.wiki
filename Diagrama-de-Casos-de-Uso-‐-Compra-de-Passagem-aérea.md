@@ -54,9 +54,9 @@ Segue abaixo os PDFs das especificações dos cenários de cada caso de uso:
 
 Caso de uso: Comprar Passagem - Gustavo Ibara - 42210720 - 10389067:
 
-imagem
+![image](https://github.com/NicholasLeal7/Projeto-de-Software-04N/assets/127363163/c73fa4bd-c46f-4fa5-9cc5-a9ebd09cc365)
 
-Link Figma
+https://www.figma.com/file/6QBtBIuyjzZ5HetgaZWpD8/Casos-de-uso---Comprar-passagem-a%C3%A9rea?type=design&node-id=0-1&mode=design&t=0dzPmpX27kjrU0xp-0
 
 Caso de uso: Cancelar Voô - Nicholas dos Santos Leal - 42210771 - 10409210:
 
