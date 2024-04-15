@@ -68,7 +68,7 @@ https://www.figma.com/file/DnXbOUnRizaBZmseHFpR0L/Cancelar-Telas?type=design&nod
 
 Caso de uso: Check-in da Passagem - Patrick Alves Gonçalves - 42214440 - 10409363:
 
-![image](https://github.com/NicholasLeal7/Projeto-de-Software-04N/assets/127363163/837e83f9-5480-4aef-9fbb-d5bb35889161)
+![image](https://github.com/NicholasLeal7/Projeto-de-Software-04N/assets/127363163/6c5c01f5-a0c4-4da9-b508-ff38b2c646c7)
 
 https://www.figma.com/file/iDjCefPe4Msxafpz0i8F2O/Check-in-Das-Passagens-A%C3%A9reas?type=design&node-id=0%3A1&mode=design&t=ppK76DQGh8O6b8LN-1
 
