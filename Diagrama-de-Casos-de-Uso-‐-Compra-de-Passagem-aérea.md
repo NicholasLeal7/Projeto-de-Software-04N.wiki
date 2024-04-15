@@ -37,11 +37,11 @@ Utilizamos o template disponibilizado no Moodle para realizar a atividade.
 
 As separações dos casos de uso para cada membro do grupo ficou da seguinte maneira:
 
-Cliente deseja comprar a passagem aérea: Gustavo Ibara - 42210720 - 10389067
+Compra a passagem aérea: Gustavo Ibara - 42210720 - 10389067
 
-Cliente deseja cancelar o voô: Nicholas dos Santos Leal - 42210771 - 10409210
+Cancela o voô: Nicholas dos Santos Leal - 42210771 - 10409210
 
-Cliente deseja fazer o check-in de seus bilhetes: Patrick Alves Gonçalves - 42214440 - 10409363
+Faz o check-in de seus bilhetes: Patrick Alves Gonçalves - 42214440 - 10409363
 
 Segue abaixo os PDFs das especificações dos cenários de cada caso de uso:
 
