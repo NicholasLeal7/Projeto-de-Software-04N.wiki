@@ -18,7 +18,7 @@ O meu caso de uso é o: Faz Check-in da passagem.
 
 Para criar o protótipo no Figma, meu grupo e eu decidimos seguir um padrão inicial: começar pela tela mobile e definir as cores que seguirão o estilo da aplicação. Após essa etapa, cada um de nós realizou a atividade individualmente.
 
-![image](https://github.com/NicholasLeal7/Projeto-de-Software-04N/assets/127363163/837e83f9-5480-4aef-9fbb-d5bb35889161)
+![image](https://github.com/NicholasLeal7/Projeto-de-Software-04N/assets/127363163/79d7d495-008b-415a-b9f5-49c86ad1d191)
 
 # Link do Figma
 
