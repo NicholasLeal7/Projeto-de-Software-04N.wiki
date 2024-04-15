@@ -45,7 +45,7 @@ Cliente deseja fazer o check-in de seus bilhetes: Patrick Alves Gonçalves - 422
 
 Segue abaixo os PDFs das especificações dos cenários de cada caso de uso:
 
-[Especificao_ComprarPassagemAerea.pdf](https://github.com/NicholasLeal7/Projeto-de-Software-04N/files/14926826/Especificao_ComprarPassagemAerea.pdf)
+[Especificacao_ComprarPassagemAerea.pdf](https://github.com/NicholasLeal7/Projeto-de-Software-04N/files/14972733/Especificacao_ComprarPassagemAerea.pdf)
 
 [Especificao_CancelarPassagemAerea.pdf](https://github.com/NicholasLeal7/Projeto-de-Software-04N/files/14913690/Especificao_CancelarPassagemAerea.pdf)
 
