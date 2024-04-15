@@ -74,7 +74,7 @@ https://www.figma.com/file/iDjCefPe4Msxafpz0i8F2O/Check-in-Das-Passagens-A%C3%A9
 
 # Diagrama de Classes de Domínio
 
-Realizamos o diagrama de classes de domínio fazendo todo o procedimento para a Construção do Diagrama de Classes, conforme explica no material de apoio postado no moodle.
+Realizamos o diagrama de classes de domínio fazendo todo o procedimento para a Construção do Diagrama de Classes, conforme explicado no material de apoio postado no moodle.
 
 ![image](https://github.com/NicholasLeal7/Projeto-de-Software-04N/assets/127363163/b10c18fe-0b0e-4d61-bdd7-dc4724be217f)
 
