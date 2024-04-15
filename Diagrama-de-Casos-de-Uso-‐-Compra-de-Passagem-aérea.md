@@ -72,4 +72,9 @@ Caso de uso: Check-in da Passagem - Patrick Alves Gonçalves - 42214440 - 104093
 
 https://www.figma.com/file/iDjCefPe4Msxafpz0i8F2O/Check-in-Das-Passagens-A%C3%A9reas?type=design&node-id=0%3A1&mode=design&t=ppK76DQGh8O6b8LN-1
 
+# Diagrama de Classes de Domínio
+
+![image](https://github.com/NicholasLeal7/Projeto-de-Software-04N/assets/127363163/69585e44-97f9-43e4-8ff9-db14a1311016)
+
+
 
