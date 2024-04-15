@@ -12,7 +12,7 @@ Para realizarmos a especificação dos cenários do caso de uso, selecionamos os
 
 O meu caso de uso é o: Compra a passagem aérea.
 
-[Especificação_ComprarPassagem.pdf](https://github.com/NicholasLeal7/Projeto-de-Software-04N/files/14972886/Especificacao_ComprarPassagem.pdf)
+[Especificacao_ComprarPassagemAerea.pdf](https://github.com/NicholasLeal7/Projeto-de-Software-04N/files/14972897/Especificacao_ComprarPassagemAerea.pdf)
 
 # Protótipo Figma
 Para criar o protótipo no Figma, meu grupo e eu decidimos seguir um padrão inicial: começar pela tela mobile e definir as cores que seguirão o estilo da aplicação. Após essa etapa, cada um de nós realizou a atividade individualmente.
