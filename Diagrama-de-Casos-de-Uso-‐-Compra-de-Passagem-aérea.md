@@ -47,7 +47,7 @@ Segue abaixo os PDFs das especificações dos cenários de cada caso de uso:
 
 [Especificacao_ComprarPassagem_.pdf](https://github.com/NicholasLeal7/Projeto-de-Software-04N/files/14973511/Especificacao_ComprarPassagem_.pdf)
 
-[Especificao_CancelarPassagemAerea.pdf](https://github.com/NicholasLeal7/Projeto-de-Software-04N/files/14913690/Especificao_CancelarPassagemAerea.pdf)
+[Especificao_CancelarPassagemAerea_Refeito(4).pdf](https://github.com/NicholasLeal7/Projeto-de-Software-04N/files/15045696/Especificao_CancelarPassagemAerea_Refeito.4.pdf)
 
 [Especificao_FazCheckInBilhetes.pdf](https://github.com/NicholasLeal7/Projeto-de-Software-04N/files/14973480/Especificao_FazCheckInBilhetes.pdf)
 
