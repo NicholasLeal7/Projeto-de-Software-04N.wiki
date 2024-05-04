@@ -21,7 +21,7 @@ Trabalho na Engemon IT em um projeto interno no Banco Pan, atuando como estágia
 
 # Proposta de Tema
 
-O projeto que decidimos abordar é “Compras de Passagens Aéreas”. Este tema foi selecionado após uma discussão criteriosa sobre qual seria o melhor assunto para o nosso trabalho. A ideia central é tratar do processo de aquisição de passagens aéreas por um cliente, uma atividade comum, mas que pode ser complexa e demorada.
+O projeto que decidimos abordar é um “Sistema de reserva de voôs”. Este tema foi selecionado após uma discussão criteriosa sobre qual seria o melhor assunto para o nosso trabalho. A ideia central é tratar do processo de aquisição de passagens aéreas por um cliente, uma atividade comum, mas que pode ser complexa e demorada.
 
 A proposta é desenvolver um sistema que simplifique e otimize essa experiência para os clientes. O sistema irá gerenciar várias etapas do processo de compra, desde a aquisição inicial da passagem até o check-in dos bilhetes. Além disso, o sistema também permitirá que os clientes cancelem ou remarquem seus voos, proporcionando maior flexibilidade e conveniência.
 
