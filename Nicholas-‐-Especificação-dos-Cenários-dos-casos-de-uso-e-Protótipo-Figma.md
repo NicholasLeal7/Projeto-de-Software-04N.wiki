@@ -12,7 +12,7 @@ Para realizarmos a especificação dos cenários do caso de uso, selecionamos os
 
 O meu caso de uso é o: Cliente deseja cancelar o voô
 
-[Especificao_CancelarPassagemAerea_Refeito(4).pdf](https://github.com/NicholasLeal7/Projeto-de-Software-04N/files/15045696/Especificao_CancelarPassagemAerea_Refeito.4.pdf)
+[Especificao_CancelarPassagemAerea_Refeito2.pdf](https://github.com/NicholasLeal7/Projeto-de-Software-04N/files/15208329/Especificao_CancelarPassagemAerea_Refeito2.pdf)
 
 # Protótipo Figma
 
