@@ -48,7 +48,7 @@ Segue abaixo os PDFs das especificações dos cenários de cada caso de uso:
 
 [Especificao_CancelarPassagemAerea_Refeito(4).pdf](https://github.com/NicholasLeal7/Projeto-de-Software-04N/files/15045696/Especificao_CancelarPassagemAerea_Refeito.4.pdf)
 
-[Especificacao_FazCheckInDaPassagem.pdf](https://github.com/NicholasLeal7/Projeto-de-Software-04N/files/15206649/Especificacao_FazCheckInDaPassagem.pdf)
+[Especificacao_FazCheckInDaPassagem.pdf](https://github.com/NicholasLeal7/Projeto-de-Software-04N/files/15206697/Especificacao_FazCheckInDaPassagem.pdf)
 
 # Protótipo Figma
 
