@@ -10,7 +10,7 @@ RA: 10409363
 
 Para realizarmos a especificação dos cenários do caso de uso, selecionamos os três principais casos de uso para dividirmos entre o nosso grupo.
 
-O meu caso de uso é o: Faz Check-in da passagem.
+O meu caso de uso é o: Faz Check-in da reserva.
 
 [Especificacao_FazCheckInDaPassagem.pdf](https://github.com/NicholasLeal7/Projeto-de-Software-04N/files/15206698/Especificacao_FazCheckInDaPassagem.pdf)
 
