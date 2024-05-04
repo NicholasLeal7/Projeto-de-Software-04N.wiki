@@ -38,9 +38,9 @@ As separações dos casos de uso para cada membro do grupo ficou da seguinte man
 
 Compra a passagem aérea: Gustavo Ibara - 42210720 - 10389067
 
-Cancela o voô: Nicholas dos Santos Leal - 42210771 - 10409210
+Cancela voo: Nicholas dos Santos Leal - 42210771 - 10409210
 
-Faz o check-in de seus bilhetes: Patrick Alves Gonçalves - 42214440 - 10409363
+Faz check-in da passagem: Patrick Alves Gonçalves - 42214440 - 10409363
 
 Segue abaixo os PDFs das especificações dos cenários de cada caso de uso:
 
@@ -48,7 +48,8 @@ Segue abaixo os PDFs das especificações dos cenários de cada caso de uso:
 
 [Especificao_CancelarPassagemAerea_Refeito(4).pdf](https://github.com/NicholasLeal7/Projeto-de-Software-04N/files/15045696/Especificao_CancelarPassagemAerea_Refeito.4.pdf)
 
-[Especificao_FazCheckInBilhetes.pdf](https://github.com/NicholasLeal7/Projeto-de-Software-04N/files/14973480/Especificao_FazCheckInBilhetes.pdf)
+[Especificacao_FazCheckInDaPassagem.pdf](https://github.com/NicholasLeal7/Projeto-de-Software-04N/files/15206600/Especificacao_FazCheckInDaPassagem.pdf)
+
 
 # Protótipo Figma
 
