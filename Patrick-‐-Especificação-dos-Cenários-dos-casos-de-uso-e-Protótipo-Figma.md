@@ -26,5 +26,7 @@ https://www.figma.com/file/iDjCefPe4Msxafpz0i8F2O/Check-in-Das-Passagens-A%C3%A9
 
 # Diagrama de Sequência Inicial
 
+O meu caso de uso é o: Faz Check-in da reserva.
+
 ![image](https://github.com/NicholasLeal7/Projeto-de-Software-04N/assets/127363163/97fca949-2f26-483c-87db-b95536e4196f)
 
