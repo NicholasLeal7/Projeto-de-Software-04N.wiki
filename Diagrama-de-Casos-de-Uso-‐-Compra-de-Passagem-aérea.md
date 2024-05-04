@@ -26,7 +26,7 @@ O projeto que decidimos abordar é um “Sistema de reserva de voôs”. Este te
 A proposta é desenvolver um sistema que simplifique e otimize essa experiência para os clientes. O sistema irá gerenciar várias etapas do processo de compra, desde a aquisição inicial da passagem até o check-in dos bilhetes. Além disso, o sistema também permitirá que os clientes cancelem ou remarquem seus voos, proporcionando maior flexibilidade e conveniência.
 
 # Diagrama de Casos de Uso
-![image](https://github.com/NicholasLeal7/Projeto-de-Software-04N/assets/127363163/15da79fe-045e-449d-94e0-fc11e8f43b6d)
+![image](https://github.com/NicholasLeal7/Projeto-de-Software-04N/assets/127363163/fa4fc51e-2f94-4d47-9368-719c70a7e33d)
 
 # Especificação dos cenário do caso de uso
 
@@ -36,11 +36,11 @@ Utilizamos o template disponibilizado no Moodle para realizar a atividade.
 
 As separações dos casos de uso para cada membro do grupo ficou da seguinte maneira:
 
-Compra a passagem aérea: Gustavo Ibara - 42210720 - 10389067
+Compra passagem aérea: Gustavo Ibara - 42210720 - 10389067
 
-Cancela voo: Nicholas dos Santos Leal - 42210771 - 10409210
+Cancela reserva: Nicholas dos Santos Leal - 42210771 - 10409210
 
-Faz check-in da passagem: Patrick Alves Gonçalves - 42214440 - 10409363
+Faz check-in da reserva: Patrick Alves Gonçalves - 42214440 - 10409363
 
 Segue abaixo os PDFs das especificações dos cenários de cada caso de uso:
 
@@ -52,20 +52,19 @@ Segue abaixo os PDFs das especificações dos cenários de cada caso de uso:
 
 # Protótipo Figma
 
-Caso de uso: Comprar Passagem - Gustavo Ibara - 42210720 - 10389067:
+Caso de uso: Compra Passagem aérea - Gustavo Ibara - 42210720 - 10389067:
 
 ![image](https://github.com/NicholasLeal7/Projeto-de-Software-04N/assets/127363163/c73fa4bd-c46f-4fa5-9cc5-a9ebd09cc365)
 
 https://www.figma.com/file/6QBtBIuyjzZ5HetgaZWpD8/Casos-de-uso---Comprar-passagem-a%C3%A9rea?type=design&node-id=0-1&mode=design&t=0dzPmpX27kjrU0xp-0
 
-Caso de uso: Cancelar Voô - Nicholas dos Santos Leal - 42210771 - 10409210:
+Caso de uso: Cancela reserva - Nicholas dos Santos Leal - 42210771 - 10409210:
 
 ![image](https://github.com/NicholasLeal7/Projeto-de-Software-04N/assets/127363163/9e4ef69f-1cff-46d9-89ab-99a904180eb3)
 
-
 https://www.figma.com/file/DnXbOUnRizaBZmseHFpR0L/Cancelar-Telas?type=design&node-id=0%3A1&mode=design&t=i73sZU98WGuAW6Ya-1
 
-Caso de uso: Check-in da Passagem - Patrick Alves Gonçalves - 42214440 - 10409363:
+Caso de uso: Faz check-in da reserva - Patrick Alves Gonçalves - 42214440 - 10409363:
 
 ![image](https://github.com/NicholasLeal7/Projeto-de-Software-04N/assets/127363163/6c5c01f5-a0c4-4da9-b508-ff38b2c646c7)
 
