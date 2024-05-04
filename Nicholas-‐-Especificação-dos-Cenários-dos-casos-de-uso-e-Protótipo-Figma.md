@@ -22,3 +22,6 @@ Para criar o protótipo no Figma, meu grupo e eu decidimos seguir um padrão ini
 
 https://www.figma.com/file/iDjCefPe4Msxafpz0i8F2O/Check-in-Das-Passagens-A%C3%A9reas?type=design&node-id=0%3A1&mode=design&t=ppK76DQGh8O6b8LN-1
 
+Diagrama de sequencia para cancelamento de reserva:
+
+![image](https://github.com/NicholasLeal7/Projeto-de-Software-04N/assets/99501628/e1e9cfcd-f8f2-4b2c-a20c-0ddfbb135520)
