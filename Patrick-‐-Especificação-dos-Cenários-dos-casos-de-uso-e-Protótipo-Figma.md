@@ -12,7 +12,7 @@ Para realizarmos a especificação dos cenários do caso de uso, selecionamos os
 
 O meu caso de uso é o: Faz Check-in da reserva.
 
-[Especificacao_FazCheckInDaPassagem.pdf](https://github.com/NicholasLeal7/Projeto-de-Software-04N/files/15206698/Especificacao_FazCheckInDaPassagem.pdf)
+[Especificacao_FazCheckInDaReserva.pdf](https://github.com/NicholasLeal7/Projeto-de-Software-04N/files/15208242/Especificacao_FazCheckInDaReserva.pdf)
 
 # Protótipo Figma
 
