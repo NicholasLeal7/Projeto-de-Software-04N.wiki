@@ -78,4 +78,5 @@ Realizamos o diagrama de classes de domínio fazendo todo o procedimento para a 
 
 ![image](https://github.com/NicholasLeal7/Projeto-de-Software-04N/assets/127363163/df8fd5b6-a569-4e9a-a714-3de2bbd167b0)
 
+PDF Imagem: [Diagrama_De_Classes_De_Dominio.pdf](https://github.com/NicholasLeal7/Projeto-de-Software-04N/files/15206612/Diagrama_De_Classes_De_Dominio.pdf)
 
