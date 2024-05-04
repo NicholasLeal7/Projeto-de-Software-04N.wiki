@@ -78,4 +78,15 @@ Realizamos o diagrama de classes de domínio fazendo todo o procedimento para a 
 
 PDF Imagem:  [Diagrama_De_Classes_De_Dominio.pdf](https://github.com/NicholasLeal7/Projeto-de-Software-04N/files/15207378/Diagrama_De_Classes_De_Dominio.pdf)
 
+# Diagrama de Sequência Inicial
+
+As separações dos casos de uso para cada membro do grupo ficou da seguinte maneira:
+
+Compra passagem aérea: Gustavo Ibara - 42210720 - 10389067
+
+Cancela reserva: Nicholas dos Santos Leal - 42210771 - 10409210
+
+Faz check-in da reserva: Patrick Alves Gonçalves - 42214440 - 10409363
+
+![image](https://github.com/NicholasLeal7/Projeto-de-Software-04N/assets/127363163/6f25c6ac-e233-4776-9063-ba64f2c70aa9)
 
