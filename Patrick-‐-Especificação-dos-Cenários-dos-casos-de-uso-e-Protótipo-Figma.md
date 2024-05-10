@@ -30,3 +30,10 @@ O meu caso de uso é o: Faz Check-in da reserva.
 
 ![image](https://github.com/NicholasLeal7/Projeto-de-Software-04N/assets/127363163/97fca949-2f26-483c-87db-b95536e4196f)
 
+# Diagrama de Sequência detalhado
+
+O meu caso de uso é o: Faz Check-in da reserva.
+
+![image](https://github.com/NicholasLeal7/Projeto-de-Software-04N/assets/127363163/d145dcf5-f964-4685-9f8e-50eac327f58b)
+
+
