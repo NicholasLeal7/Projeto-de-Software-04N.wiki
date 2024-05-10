@@ -104,7 +104,7 @@ Compra passagem aérea: Gustavo Ibara - 42210720 - 10389067
 
 Cancela reserva: Nicholas dos Santos Leal - 42210771 - 10409210
 
-(img)
+![image](https://github.com/NicholasLeal7/Projeto-de-Software-04N/assets/99501628/88b15507-bb79-4278-8894-f6aad2278b8f)
 
 Faz check-in da reserva: Patrick Alves Gonçalves - 42214440 - 10409363
 
