@@ -25,3 +25,9 @@ https://www.figma.com/file/iDjCefPe4Msxafpz0i8F2O/Check-in-Das-Passagens-A%C3%A9
 Diagrama de sequencia para cancelamento de reserva:
 
 ![image](https://github.com/NicholasLeal7/Projeto-de-Software-04N/assets/99501628/e1e9cfcd-f8f2-4b2c-a20c-0ddfbb135520)
+
+# Diagrama de Sequência detalhado
+O meu caso de uso é o: Faz Check-in da reserva.
+
+![image](https://github.com/NicholasLeal7/Projeto-de-Software-04N/assets/99501628/dc04e06a-ff5c-406b-85a2-b3efc9965b8e)
+
