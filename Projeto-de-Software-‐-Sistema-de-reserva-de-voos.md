@@ -94,3 +94,19 @@ Faz check-in da reserva: Patrick Alves Gonçalves - 42214440 - 10409363
 
 ![image](https://github.com/NicholasLeal7/Projeto-de-Software-04N/assets/127363163/6f25c6ac-e233-4776-9063-ba64f2c70aa9)
 
+# Diagrama de Sequência Detalhado
+
+As separações dos casos de uso para cada membro do grupo ficou da seguinte maneira:
+
+Compra passagem aérea: Gustavo Ibara - 42210720 - 10389067
+
+(img)
+
+Cancela reserva: Nicholas dos Santos Leal - 42210771 - 10409210
+
+(img)
+
+Faz check-in da reserva: Patrick Alves Gonçalves - 42214440 - 10409363
+
+![image](https://github.com/NicholasLeal7/Projeto-de-Software-04N/assets/127363163/73a6ba8a-0421-4bff-9a50-dd22fc12963a)
+
