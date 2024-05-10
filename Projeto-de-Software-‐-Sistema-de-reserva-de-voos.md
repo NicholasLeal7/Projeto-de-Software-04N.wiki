@@ -92,7 +92,7 @@ Cancela reserva: Nicholas dos Santos Leal - 42210771 - 10409210
 
 Faz check-in da reserva: Patrick Alves Gonçalves - 42214440 - 10409363
 
-![image](https://github.com/NicholasLeal7/Projeto-de-Software-04N/assets/127363163/6f25c6ac-e233-4776-9063-ba64f2c70aa9)
+![image](https://github.com/NicholasLeal7/Projeto-de-Software-04N/assets/127363163/80ceb57e-7e93-4fdf-9d6d-5e4b8097b928)
 
 # Diagrama de Sequência Detalhado
 
