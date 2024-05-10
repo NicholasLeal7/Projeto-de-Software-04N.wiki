@@ -84,7 +84,7 @@ As separações dos casos de uso para cada membro do grupo ficou da seguinte man
 
 Compra passagem aérea: Gustavo Ibara - 42210720 - 10389067
 
-PDF Imagem: [Documento5.pdf](https://github.com/NicholasLeal7/Projeto-de-Software-04N/files/15280313/Documento5.pdf)
+![327979959-c771d25d-e92e-4bcb-b4f3-1f2ea4cc39d4](https://github.com/NicholasLeal7/Projeto-de-Software-04N/assets/126263588/cfd5c519-1028-4dbd-96dc-1ebdda9d267e)
 
 Cancela reserva: Nicholas dos Santos Leal - 42210771 - 10409210
 
