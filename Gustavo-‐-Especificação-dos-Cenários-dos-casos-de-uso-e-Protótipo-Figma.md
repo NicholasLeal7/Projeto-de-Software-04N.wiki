@@ -26,3 +26,7 @@ https://www.figma.com/file/6QBtBIuyjzZ5HetgaZWpD8/Casos-de-uso---Comprar-passage
 Meu caso de uso é: Comprar passagem
 
 ![327979959-c771d25d-e92e-4bcb-b4f3-1f2ea4cc39d4](https://github.com/NicholasLeal7/Projeto-de-Software-04N/assets/126263588/cfd5c519-1028-4dbd-96dc-1ebdda9d267e)
+
+# Diagrama de sequência detalhado
+Meu caso de uso é: Comprar passagem
+![image](https://github.com/NicholasLeal7/Projeto-de-Software-04N/assets/126263588/27f59c50-d43f-4bcc-8531-deb0a7c520d3)
