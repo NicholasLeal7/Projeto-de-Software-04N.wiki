@@ -29,4 +29,4 @@ Meu caso de uso é o: Comprar passagem
 
 # Diagrama de sequência detalhado
 Meu caso de uso é o: Comprar passagem
-![image](https://github.com/NicholasLeal7/Projeto-de-Software-04N/assets/126263588/27f59c50-d43f-4bcc-8531-deb0a7c520d3)
+![image](https://github.com/NicholasLeal7/Projeto-de-Software-04N/assets/126263588/d6b105cb-92bd-4e07-a172-a1e93cba4ea1)
