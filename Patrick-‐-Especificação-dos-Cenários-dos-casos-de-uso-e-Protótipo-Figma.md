@@ -36,4 +36,11 @@ O meu caso de uso é o: Faz Check-in da reserva.
 
 ![image](https://github.com/NicholasLeal7/Projeto-de-Software-04N/assets/127363163/d145dcf5-f964-4685-9f8e-50eac327f58b)
 
+# Diagrama de Classes de Projeto para meu caso de uso
+
+O meu caso de uso é o: Faz Check-in da reserva.
+
+![image](https://github.com/NicholasLeal7/Projeto-de-Software-04N/assets/127363163/545f08e1-c6d4-467d-8515-cdcd0fd8b74a)
+
+
 
