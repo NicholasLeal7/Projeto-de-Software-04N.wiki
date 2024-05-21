@@ -31,3 +31,7 @@ O meu caso de uso é o: Cancela Reserva.
 
 ![image](https://github.com/NicholasLeal7/Projeto-de-Software-04N/assets/99501628/af14fae2-6d47-4071-abcc-dedec4ac04d9)
 
+# Diagrama de Classes de Projeto para meu caso de uso
+O meu caso de uso é o: Cancela Reserva.
+
+![image](https://github.com/NicholasLeal7/Projeto-de-Software-04N/assets/99501628/7cbc8503-4cbb-4ddf-9d80-d594fdc2b37b)
