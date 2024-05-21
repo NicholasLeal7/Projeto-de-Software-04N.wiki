@@ -35,4 +35,4 @@ Meu caso de uso é o: Comprar passagem
 # Diagrama de classes de projeto
 Meu caso de uso é: Comprar passagem
 
-![image](https://github.com/NicholasLeal7/Projeto-de-Software-04N/assets/126263588/69eff698-c1cd-4cc8-abc5-9ff64f984a46)
+![image](https://github.com/NicholasLeal7/Projeto-de-Software-04N/assets/126263588/1176b6f1-fc6d-4773-937c-cfc27feb96d3)
