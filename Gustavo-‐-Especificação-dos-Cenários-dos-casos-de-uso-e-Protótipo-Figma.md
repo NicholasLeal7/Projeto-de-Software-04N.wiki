@@ -30,3 +30,7 @@ Meu caso de uso é o: Comprar passagem
 # Diagrama de sequência detalhado
 Meu caso de uso é o: Comprar passagem
 ![image](https://github.com/NicholasLeal7/Projeto-de-Software-04N/assets/126263588/d6b105cb-92bd-4e07-a172-a1e93cba4ea1)
+
+# Diagrama de classes de projeto
+Meu caso de uso é: Comprar passagem
+![image](https://github.com/NicholasLeal7/Projeto-de-Software-04N/assets/126263588/69eff698-c1cd-4cc8-abc5-9ff64f984a46)
